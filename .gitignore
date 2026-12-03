@@ -1,5 +1,6 @@
 venv
-winvenv.idea/
+winvenv
+.idea/
 *.iml
 __pycache__/
 *.pyc
