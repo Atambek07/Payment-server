@@ -1,2 +1,12 @@
 venv
-winvenv
+winvenv.idea/
+*.iml
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+venv/
+.venv/
+node_modules/
+target/
+out/
